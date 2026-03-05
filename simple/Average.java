@@ -1,3 +1,7 @@
+// Program 1
+// javac Average.java
+// java Average
+
 import java.util.*;
 
 class Average {

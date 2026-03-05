@@ -1,3 +1,7 @@
+// Program 2
+// javac typecast.java
+// java typecast
+
 class typecast {
     public static void main(String args[]) {
         byte b = 100;

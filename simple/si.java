@@ -1,3 +1,7 @@
+// Program 5
+// javac si.java
+// java si
+
 import java.util.*;
 
 class si {

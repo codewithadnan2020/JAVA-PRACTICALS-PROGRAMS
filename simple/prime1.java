@@ -1,3 +1,7 @@
+// Program 3
+// javac prime1.java
+// java prime1
+
 class prime1 {
     public static void main(String args[]) {
         for (int i = 0; i < args.length; i++) {

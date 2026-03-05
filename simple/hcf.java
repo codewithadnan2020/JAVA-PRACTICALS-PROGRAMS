@@ -1,6 +1,10 @@
+// Program 4
+// javac hcf.java
+// java hcf
+
 import java.util.*;
 
-class HCF {
+class hcf {
     public static void main(String args[]) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter first number: ");

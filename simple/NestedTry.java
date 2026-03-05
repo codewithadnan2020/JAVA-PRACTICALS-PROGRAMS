@@ -1,3 +1,7 @@
+// Program 10
+// javac NestedTry.java
+// java NestedTry
+
 class NestedTry {
     public static void main(String args[]) {
 

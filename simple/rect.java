@@ -1,3 +1,7 @@
+// Program 6
+// javac rect.java
+// java Box
+
 class Rect {
     int l, b;
 

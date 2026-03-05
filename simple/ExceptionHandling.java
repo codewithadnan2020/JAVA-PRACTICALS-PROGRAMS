@@ -1,5 +1,6 @@
-// Program 9 - (11)
-
+// Program 9
+// javac ExceptionHandling.java
+// java exception
 class exception {
 
     public static void main(String args[]) {

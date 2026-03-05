@@ -1,3 +1,7 @@
+// Program 8
+// javac StringDemo.java
+// java StringDemo
+
 public class StringDemo {
     public static void main(String args[]) {
 

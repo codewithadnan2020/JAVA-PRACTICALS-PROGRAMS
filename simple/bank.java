@@ -1,3 +1,7 @@
+// Program 7
+// javac bank.java
+// java Bank
+
 class Bank {
 
     static int accNo = 10001;
